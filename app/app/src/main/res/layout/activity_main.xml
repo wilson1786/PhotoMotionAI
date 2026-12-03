@@ -24,9 +24,11 @@
         android:layout_marginTop="12dp" />
 
     <Button
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Choose Photo"
-        android:layout_marginTop="32dp" />
+        <Button
+    android:id="@+id/choosePhotoButton"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Choose Photo"
+    android:layout_marginTop="32dp" />
 
 </LinearLayout>
