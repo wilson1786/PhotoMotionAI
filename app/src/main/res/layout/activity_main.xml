@@ -37,5 +37,10 @@
         android:layout_marginTop="20dp"
         android:scaleType="fitCenter"
         android:contentDescription="Selected photo" />
-
+    <Button
+        android:id="@+id/animatePhotoButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Animate Photo"
+        android:layout_marginTop="20dp" />
 </LinearLayout>
